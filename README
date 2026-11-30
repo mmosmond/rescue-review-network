@@ -1,7 +1,9 @@
-Supplementary File S2 for 'Modeling evolutionary rescue' preprint: https://ecoevorxiv.org/repository/view/11694/
+This repository contains supplementary material for the review paper 'Modeling evolutionary rescue', preprinted at https://ecoevorxiv.org/repository/view/11694/. 
 
-- Code to generate Figures 1 (simulations), 2 (network), and B5.1 (model comparison) in the review.
+- figure1.nb: code to generate figure 1 (rescue simulations)
+- figure2/: code to generate figure 2 (literature network)
+- figureB51.ipynb: code to generate figure B5.1 (model comparison)
 
-Supplementary File S2 for 'Quantifying the probability of rescue preprint: https://ecoevorxiv.org/repository/view/15256/
+Also included is the supplementary file for perspective paper 'Quantifying the probability of rescue', preprinted at https://ecoevorxiv.org/repository/view/15256/.
 
-- Code to generate Figure 3 (model) in the perspective.
+- perspective-figure3.gnu: code to generate figure 3
